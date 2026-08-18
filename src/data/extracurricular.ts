@@ -1,0 +1,1 @@
+export const extracurriculars = ["Cricket", "Carrom"];

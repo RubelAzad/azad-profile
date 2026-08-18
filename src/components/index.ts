@@ -1,0 +1,15 @@
+export { Header } from "./Header";
+export { Hero } from "./Hero";
+export { About } from "./About";
+export { Skills } from "./Skills";
+export { Experience } from "./Experience";
+export { Certifications } from "./Certifications";
+export { Education } from "./Education";
+export { Training } from "./Training";
+export { Specialization } from "./Specialization";
+export { Languages } from "./Languages";
+export { PersonalDetails } from "./PersonalDetails";
+export { References } from "./References";
+export { Extracurricular } from "./Extracurricular";
+export { Contact } from "./Contact";
+export { Footer } from "./Footer";
